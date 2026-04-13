@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giải Mã Phước Nghiệp – Sống Đời An Thịnh · Thảo Thân Thương</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:        #0c1a11;
+  --bg2:       #111f17;
+  --bg3:       #0f1c13;
+  --bg4:       #162418;
+  --cream:     #f6f1e8;
+  --cream2:    #ede5d4;
+  --cream3:    #e2d6c2;
+  --gold:      #c8a84a;
+  --gold2:     #dfc06a;
+  --gold3:     #f0dfa0;
+  --txt:       #e6e0d4;
+  --txt2:      #adbfb2;
+  --txt3:      #6a8072;
+  --red:       #c47878;
+  --red-bg:    rgba(180,80,80,.1);
+  --green-acc: #4a9e6a;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Be Vietnam Pro', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.7; font-size: 16px; }
+
+/* ── TOPBAR ── */
+.topbar {
+  background: rgba(200,168,74,.09);
+  border-bottom: 1px solid rgba(200,168,74,.2);
+  padding: 10px 24px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--gold);
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+.hero-glow {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 35% 55%, rgba(200,168,74,.07) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  min-height: 94vh;
+  align-items: stretch;
+}
+.hero-left {
+  padding: 72px 52px 72px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+.hero-right {
+  position: relative;
+  border-left: 1px solid rgba(200,168,74,.12);
+  overflow: hidden;
+}
+.hero-img {
+  width: 100%; height: 100%;
+  min-height: 580px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 10px;
+  border: none; border-radius: 0;
+  background: rgba(200,168,74,.03);
+}
+.hero-eyebrow-wrap {
+  margin-bottom: 28px;
+}
+.hero-eyebrow-sub {
+  font-size: 14.5px;
+  color: var(--txt2);
+  line-height: 1.75;
+  margin-top: 10px;
+  padding: 12px 16px;
+  background: rgba(200,168,74,.06);
+  border-left: 2px solid rgba(200,168,74,.4);
+  border-radius: 0 6px 6px 0;
+}
+.hero-eyebrow-sub em {
+  color: var(--cream);
+  font-style: italic;
+  font-weight: 500;
+}
+  display: inline-block;
+  border: 1px solid rgba(200,168,74,.4);
+  border-radius: 3px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(26px, 3.8vw, 50px);
+  font-weight: 700;
+  color: var(--cream);
+  line-height: 1.2;
+  margin-bottom: 20px;
+  letter-spacing: -.01em;
+}
+.hero-title .hl { color: var(--gold); }
+.hero-sub {
+  font-size: 14.5px;
+  color: var(--txt2);
+  line-height: 1.85;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+.no-list { list-style: none; margin: 18px 0; display: flex; flex-direction: column; gap: 10px; }
+.no-list li { font-size: 14.5px; color: var(--txt2); line-height: 1.7; display: flex; gap: 10px; }
+.no-list li .icon-no { color: var(--red); font-size: 13px; min-width: 16px; margin-top: 2px; }
+.no-list li .icon-yes { color: var(--green-acc); font-size: 13px; min-width: 16px; margin-top: 2px; }
+.no-list li.yes { color: var(--cream); font-weight: 500; }
+.cta-block { margin-top: 28px; }
+.cta-main {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--bg);
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 18px 32px;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: background .2s, transform .15s;
+  cursor: pointer;
+}
+.cta-main:hover { background: var(--gold2); transform: translateY(-2px); }
+.cta-note {
+  font-size: 12px;
+  color: var(--txt3);
+  margin-top: 10px;
+  font-style: italic;
+}
+.scarcity {
+  margin-top: 18px;
+  background: rgba(200,168,74,.07);
+  border: 1px solid rgba(200,168,74,.18);
+  border-radius: 6px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sc-text { flex: 1; }
+.sc-title { font-size: 12.5px; font-weight: 600; color: var(--gold); margin-bottom: 6px; }
+.sc-bar { height: 5px; background: rgba(255,255,255,.08); border-radius: 3px; overflow: hidden; }
+.sc-fill { height: 100%; width: 72%; background: linear-gradient(90deg, var(--gold), var(--gold2)); border-radius: 3px; }
+.sc-count { font-size: 11px; color: var(--txt3); margin-top: 5px; font-style: italic; }
+
+/* img placeholder */
+.ph-icon { font-size: 32px; opacity: .35; }
+.ph-label { font-size: 10.5px; font-weight: 600; letter-spacing: .1em; color: var(--gold); text-transform: uppercase; text-align: center; }
+.ph-note { font-size: 10.5px; color: var(--txt3); font-style: italic; text-align: center; line-height: 1.5; padding: 0 20px; }
+
+/* ── DIVIDER ── */
+.divider {
+  display: flex; align-items: center; gap: 16px; padding: 0 28px;
+}
+.dline { flex: 1; height: 1px; background: rgba(200,168,74,.12); }
+.dicon { color: var(--gold); font-size: 14px; opacity: .5; }
+
+/* ── SECTION ── */
+.sec { padding: 80px 28px; }
+.sec.alt  { background: var(--bg2); }
+.sec.alt2 { background: var(--bg3); }
+.sec.alt3 { background: var(--bg4); }
+.wrap     { max-width: 780px; margin: 0 auto; }
+.wrap-w   { max-width: 1020px; margin: 0 auto; }
+
+.sec-label {
+  display: block;
+  font-size: 9.5px;
+  letter-spacing: .2em;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.sec-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(26px, 4vw, 46px);
+  font-weight: 700;
+  color: var(--cream);
+  line-height: 1.26;
+  margin-bottom: 24px;
+}
+.sec-title .hl { color: var(--gold); }
+.sec-lead { font-size: 15.5px; color: var(--txt2); line-height: 1.9; margin-bottom: 18px; }
+.sec-lead strong { color: var(--cream); font-weight: 600; }
+.hq {
+  background: rgba(200,168,74,.07);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 6px 6px 0;
+  padding: 20px 24px;
+  margin: 24px 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(16px, 2vw, 21px);
+  font-style: italic;
+  color: var(--cream);
+  line-height: 1.72;
+}
+.hq em { color: var(--gold); font-style: normal; font-weight: 700; }
+
+/* ── PAIN QUOTES ── */
+.pain-quotes { margin: 28px 0; display: flex; flex-direction: column; gap: 12px; }
+.pq {
+  background: rgba(255,255,255,.035);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 15px;
+  color: var(--txt2);
+  line-height: 1.72;
+  font-style: italic;
+}
+.pq::before { content: '"'; color: var(--gold); font-size: 22px; font-family: 'Cormorant Garamond', serif; line-height: .5; vertical-align: -8px; margin-right: 4px; }
+
+/* ── 3 LAYERS ── */
+.layers { display: flex; flex-direction: column; gap: 14px; margin: 28px 0; }
+.layer {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 8px;
+  padding: 22px 24px;
+  display: flex; gap: 18px; align-items: flex-start;
+}
+.layer.active { border-color: rgba(200,168,74,.3); background: rgba(200,168,74,.05); }
+.layer-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px; font-weight: 700;
+  color: rgba(200,168,74,.25);
+  line-height: 1; min-width: 36px;
+}
+.layer.active .layer-num { color: var(--gold); }
+.layer-name { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--cream); margin-bottom: 6px; }
+.layer-desc { font-size: 14px; color: var(--txt2); line-height: 1.75; }
+.layer-desc em { color: var(--txt3); font-style: italic; }
+.layer.active .layer-desc { color: var(--txt); }
+
+/* ── STORY TIMELINE ── */
+.tl { margin: 32px 0; display: flex; flex-direction: column; gap: 0; }
+.tl-item { display: flex; gap: 18px; padding-bottom: 36px; position: relative; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::after {
+  content: ''; position: absolute;
+  left: 14px; top: 36px; bottom: 0;
+  width: 1px; background: rgba(200,168,74,.18);
+}
+.tl-item:last-child::after { display: none; }
+.tl-dot {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--bg2); border: 1px solid rgba(200,168,74,.35);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; flex-shrink: 0; position: relative; z-index: 1;
+}
+.tl-body { flex: 1; }
+.tl-tag { font-size: 9.5px; letter-spacing: .14em; color: var(--gold); text-transform: uppercase; font-weight: 700; margin-bottom: 6px; }
+.tl-title { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--cream); margin-bottom: 8px; line-height: 1.3; }
+.tl-text { font-size: 14.5px; color: var(--txt2); line-height: 1.88; }
+.tl-text em { color: var(--cream); font-style: italic; }
+
+/* ── OFFER BOXES ── */
+.offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0; }
+.offer-box {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(200,168,74,.12);
+  border-radius: 8px;
+  padding: 20px 22px;
+  display: flex; gap: 12px;
+}
+.ob-icon { font-size: 20px; min-width: 26px; }
+.ob-title { font-size: 14px; font-weight: 600; color: var(--cream); margin-bottom: 5px; }
+.ob-desc { font-size: 13px; color: var(--txt2); line-height: 1.7; }
+
+/* ── SESSION CARDS ── */
+.sessions { display: flex; flex-direction: column; gap: 30px; margin: 30px 0; }
+.session {
+  background: var(--bg2);
+  border: 1px solid rgba(200,168,74,.14);
+  border-radius: 10px; overflow: hidden;
+}
+.session-head {
+  background: rgba(200,168,74,.07);
+  border-bottom: 1px solid rgba(200,168,74,.12);
+  padding: 18px 26px;
+  display: flex; align-items: center; gap: 14px;
+}
+.sn {
+  background: var(--gold); color: var(--bg);
+  font-size: 10.5px; font-weight: 800; letter-spacing: .12em;
+  text-transform: uppercase; padding: 5px 12px; border-radius: 3px;
+  white-space: nowrap;
+}
+.sh-tag { font-size: 9.5px; letter-spacing: .13em; color: var(--gold); text-transform: uppercase; margin-bottom: 4px; }
+.sh-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(18px, 2.5vw, 22px); font-weight: 700; color: var(--cream); line-height: 1.28; }
+.session-body { display: grid; grid-template-columns: 1fr 300px; }
+.session-content { padding: 24px 26px; }
+.s-items { list-style: none; }
+.s-items li { display: flex; gap: 10px; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.05); font-size: 14.5px; color: var(--txt2); line-height: 1.72; }
+.s-items li:last-child { border-bottom: none; }
+.s-items li .si { color: var(--gold); font-size: 9px; margin-top: 6px; min-width: 14px; }
+.win-box {
+  margin-top: 16px;
+  background: rgba(74,158,106,.1);
+  border: 1px solid rgba(74,158,106,.25);
+  border-radius: 5px;
+  padding: 12px 16px;
+  font-size: 13px; color: #7fcfa8; line-height: 1.72;
+}
+.win-box strong { color: #a0dfb8; }
+.session-img-col { border-left: 1px solid rgba(255,255,255,.05); }
+.si-ph {
+  width: 100%; height: 100%; min-height: 260px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; padding: 16px;
+  background: rgba(255,255,255,.02);
+}
+
+/* ── TRANSFORMATION TABLE ── */
+.transform-table { width: 100%; border-collapse: collapse; margin: 28px 0; }
+.transform-table thead th {
+  padding: 12px 20px;
+  font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700;
+  text-align: left;
+}
+.transform-table thead th:first-child { color: #c07070; background: rgba(160,60,60,.12); border-radius: 6px 0 0 0; }
+.transform-table thead th:last-child { color: #70c490; background: rgba(60,140,90,.12); border-radius: 0 6px 0 0; }
+.transform-table tbody tr { border-bottom: 1px solid rgba(255,255,255,.05); }
+.transform-table tbody tr:last-child { border-bottom: none; }
+.transform-table tbody td {
+  padding: 14px 20px;
+  font-size: 14.5px; line-height: 1.75; vertical-align: top;
+}
+.transform-table tbody td:first-child { color: #c09090; background: rgba(160,60,60,.06); }
+.transform-table tbody td:last-child { color: #90c4a8; background: rgba(60,140,90,.07); }
+.transform-table tbody td:first-child { border-right: 1px solid rgba(255,255,255,.05); }
+
+/* ── PROOF ── */
+.proof-cards { display: flex; flex-direction: column; gap: 20px; margin: 28px 0; }
+.proof-card {
+  background: var(--bg2);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 10px; overflow: hidden;
+  display: grid; grid-template-columns: 76px 1fr;
+}
+.pc-avatar {
+  background: rgba(255,255,255,.03);
+  border-right: 1px solid rgba(255,255,255,.06);
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 22px 0;
+}
+.av-ph {
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 1.5px dashed rgba(200,168,74,.35);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; opacity: .5;
+  background: rgba(200,168,74,.04);
+}
+.pc-body { padding: 22px 24px; border-left: 3px solid var(--gold); }
+.pc-name { font-size: 14px; font-weight: 700; color: var(--cream); margin-bottom: 2px; }
+.pc-role { font-size: 11.5px; color: var(--txt3); margin-bottom: 12px; }
+.pc-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px; font-style: italic; color: var(--txt2); line-height: 1.8; margin-bottom: 12px;
+}
+.pc-result { font-size: 13.5px; color: #7fcfa8; font-weight: 600; line-height: 1.65; }
+.pc-quote { font-size: 13px; color: var(--txt3); font-style: italic; margin-top: 8px; line-height: 1.72; }
+.proof-cta { text-align: center; margin-top: 28px; font-family: 'Cormorant Garamond', serif; font-size: 23px; font-style: italic; color: var(--cream); }
+.proof-cta strong { color: var(--gold); }
+
+/* ── WHY 98K ── */
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 24px 0; }
+.why-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(200,168,74,.14);
+  border-radius: 8px;
+  padding: 24px;
+}
+.why-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px; font-weight: 700; color: rgba(200,168,74,.2);
+  line-height: 1; margin-bottom: 10px;
+}
+.why-title { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--gold); margin-bottom: 8px; }
+.why-desc { font-size: 14px; color: var(--txt2); line-height: 1.78; }
+
+/* ── PRICING ── */
+.price-banner {
+  background: rgba(200,168,74,.07);
+  border: 1px solid rgba(200,168,74,.2);
+  border-radius: 10px;
+  padding: 32px;
+  text-align: center;
+  margin: 28px 0;
+}
+.price-orig { font-size: 14px; color: var(--txt3); text-decoration: line-through; margin-bottom: 8px; }
+.price-main { font-family: 'Cormorant Garamond', serif; font-size: 64px; font-weight: 700; color: var(--cream); line-height: 1; }
+.price-main span { font-size: 22px; font-weight: 400; color: var(--txt3); }
+.price-note { font-size: 13.5px; color: var(--txt2); margin-top: 10px; line-height: 1.7; }
+.value-list { list-style: none; margin: 20px 0; text-align: left; display: inline-block; }
+.value-list li { font-size: 14.5px; color: var(--txt2); padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.06); display: flex; gap: 10px; }
+.value-list li:last-child { border-bottom: none; }
+.vl-icon { color: var(--gold); font-size: 10px; margin-top: 5px; min-width: 14px; }
+.total-val { font-size: 13px; color: var(--txt3); margin-top: 6px; text-align: center; }
+.guarantee {
+  background: rgba(200,168,74,.07);
+  border: 1px solid rgba(200,168,74,.18);
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin: 24px 0;
+  display: flex; gap: 18px; align-items: flex-start;
+}
+.gicon { font-size: 30px; min-width: 36px; }
+.gtext { font-size: 14.5px; color: var(--txt2); line-height: 1.85; }
+.gtext strong { color: var(--gold); }
+.gtext a { color: var(--gold2); text-decoration: none; }
+
+/* ── WHAT IS / IS NOT ── */
+.not-is-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 24px 0; }
+.ni-card { border-radius: 8px; padding: 24px; }
+.ni-card.not { background: var(--red-bg); border: 1px solid rgba(180,80,80,.2); }
+.ni-card.is { background: rgba(60,140,90,.1); border: 1px solid rgba(60,140,90,.25); }
+.ni-label { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; font-weight: 700; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.ni-card.not .ni-label { color: #c07070; }
+.ni-card.is .ni-label { color: #6fcfb0; }
+.ni-item { display: flex; gap: 10px; margin-bottom: 10px; font-size: 14px; line-height: 1.7; }
+.ni-card.not .ni-item { color: #c09090; }
+.ni-card.is .ni-item { color: #90c4a8; }
+.ni-icon { min-width: 16px; font-size: 12px; }
+
+/* ── CHOICE ── */
+.choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+.cc {
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 8px; padding: 24px;
+}
+.cc.good { border-color: rgba(200,168,74,.25); background: rgba(200,168,74,.05); }
+.cc-tag { font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; font-weight: 700; }
+.cc-items { list-style: none; }
+.cc-items li { font-size: 14px; color: var(--txt3); line-height: 1.78; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.04); }
+.cc-items li:last-child { border-bottom: none; }
+.cc.good .cc-items li { color: #90c4a8; }
+
+/* ── FAQ ── */
+.faq { margin: 8px 0; }
+.faq-item { border-bottom: 1px solid rgba(255,255,255,.07); padding: 22px 0; }
+.faq-q { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--cream); margin-bottom: 10px; line-height: 1.38; }
+.faq-a { font-size: 14.5px; color: var(--txt2); line-height: 1.85; }
+
+/* ── CLOSE ── */
+.close-q {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 2.8vw, 28px);
+  font-style: italic;
+  color: var(--cream);
+  line-height: 1.72;
+  max-width: 580px; margin: 0 auto 32px;
+  text-align: center;
+}
+.close-q em { color: var(--gold); font-style: normal; }
+.close-note { font-size: 14px; color: var(--txt3); font-style: italic; line-height: 1.8; margin-bottom: 32px; text-align: center; }
+
+/* ── SIG ── */
+.sig { text-align: center; padding: 40px 0 0; border-top: 1px solid rgba(255,255,255,.07); margin-top: 52px; }
+.sig-ph {
+  width: 80px; height: 80px; border-radius: 50%;
+  border: 1.5px dashed rgba(200,168,74,.35);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; opacity: .4;
+  background: rgba(200,168,74,.04);
+  margin: 0 auto 14px;
+}
+.sig-name { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--gold); margin-bottom: 6px; }
+.sig-role { font-size: 13px; color: var(--txt3); font-style: italic; }
+
+/* ── FOOTER ── */
+.footer { background: var(--bg3); border-top: 1px solid rgba(255,255,255,.05); padding: 22px; text-align: center; font-size: 12px; color: var(--txt3); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 780px) {
+  .hero-inner { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 56px 24px 40px; }
+  .hero-right { display: none; }
+  .offer-grid, .not-is-grid, .why-grid, .choice-grid { grid-template-columns: 1fr; }
+  .session-body { grid-template-columns: 1fr; }
+  .session-img-col { display: none; }
+  .proof-card { grid-template-columns: 1fr; }
+  .pc-avatar { display: none; }
+  .transform-table td, .transform-table th { font-size: 13px; padding: 10px 14px; }
+  .sec { padding: 56px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  Online · 20h30 ngày 23 &amp; 24 tháng 04 · Giới hạn số lượng
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+
+    <div class="hero-left">
+      <div class="hero-eyebrow-wrap">
+        <span class="hero-badge">Workshop Chuyển Hoá</span>
+        <p class="hero-eyebrow-sub">
+          Dành cho những người phụ nữ giỏi giang, khao khát tự do tài chính nhưng vẫn mắc kẹt trong vòng lặp: <em>Có tiền rồi lại mất tiền, có hạnh phúc rồi lại đánh rơi...</em>
+        </p>
+      </div>
+
+      <h1 class="hero-title">
+        Chấm Dứt Mãi Mãi Vòng Lặp Mất Tiền &amp; Tổn Thương Hôn Nhân, Chạm Lại Người Phụ Nữ An Thịnh Và <span class="hl">Tự Tin X2 Thu Nhập</span> Từ Chính Bản Sắc Của Bạn
+      </h1>
+
+      <p class="hero-sub">
+        Ngay cả khi bạn đã từng học rất nhiều về quản lý tiền, đầu tư tài chính, kinh doanh mà vẫn mất tiền, hay thậm chí là tham gia các chương trình chữa lành hôn nhân mà vẫn thấy mệt mỏi, mơ hồ về chính mình...
+      </p>
+
+      <p style="font-size: 13.5px; color: var(--gold); font-weight: 600; letter-spacing: .06em; margin-bottom: 10px; text-transform: uppercase;">X2 Thu Nhập mà không cần:</p>
+      <ul class="no-list">
+        <li><span class="icon-no">✕</span><span>Không cần làm việc kiệt sức hay gồng mình nỗ lực hơn nữa.</span></li>
+        <li><span class="icon-no">✕</span><span>Không cần đánh đổi thời gian bên con cái và gia đình.</span></li>
+        <li><span class="icon-no">✕</span><span>Không cần ý chí sắt đá hay cố gắng thay đổi bằng kỷ luật khắt khe.</span></li>
+        <li class="yes"><span class="icon-yes">✓</span><span>Hãy để sự bình an dẫn lối, tháo gỡ rào cản vô thức để thu nhập tự động tăng trưởng.</span></li>
+      </ul>
+
+      <div class="cta-block">
+        <a class="cta-main" href="#">Tôi Sẵn Sàng Tháo Gỡ Phần Mềm Lỗi &amp; Chạm An Thịnh</a>
+        <p class="cta-note">Chỉ 98.000đ · Cam kết hoàn tiền 100% nếu không thấy giá trị</p>
+      </div>
+
+      <div class="scarcity">
+        <span style="font-size:18px;">🔥</span>
+        <div class="sc-text">
+          <div class="sc-title">Chỉ còn 14 chỗ cuối cho đợt đầu tiên</div>
+          <div class="sc-bar"><div class="sc-fill"></div></div>
+          <div class="sc-count">36/50 người đã đăng ký · Đóng khi đủ chỗ</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-img">
+        <div class="ph-icon">📸</div>
+        <div class="ph-label">Ảnh chân dung Thảo</div>
+        <div class="ph-note">Thần thái an nhiên, ánh sáng tự nhiên ấm.<br>Không dùng ảnh studio quá cứng.<br>Tông xanh lá sâu hoặc nền kem nhạt.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ PAIN ══════════ -->
+<section class="sec">
+  <div class="wrap">
+    <span class="sec-label">Bạn không phải người duy nhất cảm thấy điều này</span>
+    <h2 class="sec-title">Hầu Hết Những Người Phụ Nữ Thảo Gặp Đều Kể Cùng Một Câu Chuyện</h2>
+
+    <p class="sec-lead">Chỉ tên và hoàn cảnh là khác, nhưng nỗi đau thì giống hệt nhau...</p>
+
+    <div class="pain-quotes">
+      <div class="pq">Tại sao mình cố gắng đến thế mà kết quả vẫn không tương xứng? Mình đang vật lộn với cuộc sống thay vì vận hành nó."</div>
+      <div class="pq">Có những người làm không nhiều hơn mình, thậm chí không giỏi bằng, nhưng cơ hội cứ tự tìm đến họ. Còn mình, dù đã thử đủ mọi cách..."</div>
+      <div class="pq">Mình không biết mình thực sự muốn gì, hay chỉ đang chạy theo những hình mẫu thành công của người khác?"</div>
+    </div>
+
+    <p class="sec-lead">Đau đớn hơn, bạn cảm thấy mông lung và mất phương hướng về tương lai. Mỗi lần định tiến lên, một nỗi sợ mơ hồ lại kéo bạn về, khiến bạn chấp nhận những điều không xứng đáng trong công việc và cả trong hôn nhân.</p>
+
+    <div class="hq">
+      Không. Lỗi không phải ở bạn. Cũng không phải ở số mệnh.<br>
+      Vấn đề nằm ở một bí mật mà bạn chưa từng được chỉ ra: đó chính là <em>Phần Mềm An Thịnh</em> (Hệ Điều Hành Tâm Thức) của bạn.
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ MECHANISM ══════════ -->
+<section class="sec alt">
+  <div class="wrap">
+    <span class="sec-label">Cơ chế độc nhất</span>
+    <h2 class="sec-title">Tại Sao Bạn Đã Rất Cố Gắng Mà Cuộc Đời Vẫn Không Dịch Chuyển?</h2>
+
+    <p class="sec-lead">Đây không phải câu hỏi về kỹ năng. Không phải về sự cố gắng. Đây là câu hỏi về <strong>Tầng Vận Hành</strong>.</p>
+    <p class="sec-lead">Kỹ năng, chiến lược, công cụ chỉ là phần nổi của tảng băng. Còn 80% ẩn bên dưới chính là phần mềm đang điều khiển bạn.</p>
+
+    <div class="layers">
+      <div class="layer">
+        <div class="layer-num">1</div>
+        <div>
+          <div class="layer-name">Tầng Hành Động</div>
+          <div class="layer-desc">Kỹ năng &amp; Chiến lược: Học bán hàng, marketing, đầu tư. <em>Nhưng nếu tầng gốc lỗi, làm nhiều chỉ thêm mệt.</em></div>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="layer-num">2</div>
+        <div>
+          <div class="layer-name">Tầng Tư Duy</div>
+          <div class="layer-desc">Mindset &amp; Niềm tin: Suy nghĩ tích cực, tư duy tăng trưởng. <em>Vẫn chưa đủ nếu phần mềm gốc không thay đổi.</em></div>
+        </div>
+      </div>
+      <div class="layer active">
+        <div class="layer-num">3</div>
+        <div>
+          <div class="layer-name">Tầng Phần Mềm An Thịnh</div>
+          <div class="layer-desc">Hệ điều hành vô thức: Quyết định bạn cảm thấy mình xứng đáng nhận bao nhiêu. Cách bạn phản ứng với tiền, cơ hội và tổn thương. <strong style="color: var(--gold);">Đây là nơi Thảo tác động vào.</strong></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hq">
+      Để tháo gỡ phần mềm lỗi, Thảo không dùng những lý thuyết suông, mà dùng <em>Bản Đồ Phước Báu &amp; Nghiệp Quả</em> — giúp bạn nhìn thấu Kho Phước Báu (thế mạnh) và Kho Nợ Nghiệp (điểm kẹt) để vận hành cuộc đời trong sự thấu suốt.
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ STORY ══════════ -->
+<section class="sec">
+  <div class="wrap">
+    <span class="sec-label">Câu chuyện thật</span>
+    <h2 class="sec-title">Thảo Cũng Từng Là Một <span class="hl">"Chiến Binh Mệt Mỏi"</span> Như Bạn</h2>
+
+    <p class="sec-lead">Thảo không kể chuyện này để gây ấn tượng, mà để bạn biết mình sẽ đi cùng ai.</p>
+
+    <div class="tl">
+
+      <div class="tl-item">
+        <div class="tl-dot">🌱</div>
+        <div class="tl-body">
+          <div class="tl-tag">Trước 2018 · Người phụ nữ có tất cả</div>
+          <div class="tl-title">13 năm làm thuê, 2 tỷ đồng tích lũy và một khoảng trống không tên</div>
+          <p class="tl-text">Thảo từng có 13 năm làm thuê, tích lũy 2 tỷ đồng. Trong mắt mọi người, Thảo là người phụ nữ may mắn có tất cả. Nhưng bên trong, Thảo luôn cảm thấy một khoảng trống không tên. Thảo mải miết chạy theo những tiêu chuẩn thành công của xã hội mà không hề hay biết mình đang lạc đường. Thảo vẫn rất <em>mơ hồ về điều mình thật sự khao khát</em> và không biết mình muốn trở thành con người như thế nào.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot">🌧</div>
+        <div class="tl-body">
+          <div class="tl-tag">2018 đến 2020 · Hai năm thiêu thân</div>
+          <div class="tl-title">Theo tiếng gọi tự do và 2 tỷ đồng cất cánh mà bay</div>
+          <p class="tl-text">Thảo nghỉ làm thuê và lao vào đầu tư và giao dịch tài chính, rồi 2 tỷ đồng tích lũy 10 năm cất cánh mà bay. Thảo rơi xuống điểm tối nhất: quay lại làm thuê với mức lương chỉ 10 triệu mỗi tháng, 10 tiếng mỗi ngày, hôn nhân rạn nứt, đêm đêm nhìn con ngủ mà nước mắt rơi không ngừng.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot">✨</div>
+        <div class="tl-body">
+          <div class="tl-tag">2021 đến 2023 · Bước ngoặt phép màu</div>
+          <div class="tl-title">Giải mã Bản Đồ Phước Báu &amp; Nghiệp Quả và nhìn thấy chính mình lần đầu</div>
+          <p class="tl-text">Trong bóng tối đó, Thảo nhận ra một sự thật: <em>Thảo không hề biết mình thực sự muốn gì. Thảo chỉ đang chạy theo những phần mềm mà thế giới cài đặt vào đầu.</em><br><br>Khi Thảo dùng Bản Đồ Phước Báu &amp; Nghiệp Quả để giải mã chính mình, Thảo lần đầu tiên gọi tên được khao khát thật sự của linh hồn. Khi định danh được điều mình muốn, mọi mông lung biến mất. Thảo không còn chiến đấu với cuộc đời, mà bắt đầu vận hành nó.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot">🌿</div>
+        <div class="tl-body">
+          <div class="tl-tag">2023 và Bây Giờ · An thịnh thật sự</div>
+          <div class="tl-title">Thu nhập x10, hôn nhân chữa lành và quan trọng nhất: sự bình an</div>
+          <p class="tl-text">Thu nhập tăng x10 lần, hôn nhân được chữa lành và quan trọng nhất: Thảo tìm thấy sự Bình An. Giờ đây, Thảo ở đây để giúp bạn tháo gỡ phần mềm lỗi, gọi tên khao khát thật sự và chấm dứt sự mông lung trong cuộc đời bạn.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- MID CTA -->
+<section class="sec alt2" style="padding: 56px 24px; text-align: center;">
+  <div class="wrap">
+    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(22px, 3vw, 34px); color: var(--cream); margin-bottom: 16px; font-weight: 700;">Bạn Hoàn Toàn Có Thể Tháo Gỡ Từ Gốc Rễ.</h3>
+    <p style="font-size: 14.5px; color: var(--txt2); margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; line-height: 1.8;">Để sống cuộc đời của Phụ Nữ An Vui Thịnh Vượng thật sự. Để được là chính mình mà không phải đánh đổi.</p>
+    <a class="cta-main" href="#">Tôi Sẵn Sàng Tháo Gỡ Phần Mềm Lỗi &amp; Chạm An Thịnh</a>
+    <p class="cta-note" style="margin-top: 12px;">20h30 · Ngày 23 và 24/04/2026 · Online Zoom</p>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ OFFER ══════════ -->
+<section class="sec">
+  <div class="wrap">
+    <span class="sec-label">Chi tiết chương trình</span>
+    <h2 class="sec-title">Workshop Này Thực Sự Là Gì?</h2>
+
+    <div class="not-is-grid">
+      <div class="ni-card not">
+        <div class="ni-label">Workshop này KHÔNG PHẢI là</div>
+        <div class="ni-item"><span class="ni-icon">✕</span><span>Học kiếm tiền nhanh hay truyền cảm hứng nhất thời</span></div>
+        <div class="ni-item"><span class="ni-icon">✕</span><span>Công thức chung cho đám đông</span></div>
+        <div class="ni-item"><span class="ni-icon">✕</span><span>Thêm một khóa học kỹ năng hay chiến lược kinh doanh</span></div>
+      </div>
+      <div class="ni-card is">
+        <div class="ni-label">Workshop này THỰC SỰ là</div>
+        <div class="ni-item"><span class="ni-icon">✓</span><span>Sử dụng Bản Đồ Phước Báu &amp; Nghiệp Quả để gọi tên điểm kẹt</span></div>
+        <div class="ni-item"><span class="ni-icon">✓</span><span>Thực hành gọi tên khao khát thật sự của linh hồn</span></div>
+        <div class="ni-item"><span class="ni-icon">✓</span><span>Lộ trình cá nhân hoá để tái lập phần mềm An Thịnh trong bạn</span></div>
+      </div>
+    </div>
+
+    <div class="sessions">
+
+      <!-- BUỔI 1 -->
+      <div class="session">
+        <div class="session-head">
+          <div class="sn">Buổi 1 · Thức Tỉnh</div>
+          <div>
+            <div class="sh-tag">Thứ 5 · 23/04/2026 · 20h30 đến 22h30 · Online Zoom</div>
+            <div class="sh-title">Giải Mã Hệ Thống Vô Hình &amp; Bản Đồ Phước Báu Nghiệp Quả</div>
+          </div>
+        </div>
+        <div class="session-body">
+          <div class="session-content">
+            <ul class="s-items">
+              <li><span class="si">◆</span><span>Nhìn thấy phần mềm ngầm đang điều hành tài chính và hôn nhân của bạn</span></li>
+              <li><span class="si">◆</span><span>Hiểu tại sao mâu thuẫn tiền bạc trong hôn nhân không phải là ngẫu nhiên và không phải lỗi của bạn</span></li>
+              <li><span class="si">◆</span><span>Nhận diện chính xác 1 đến 3 niềm tin lỗi đang giữ tài chính đứng yên</span></li>
+              <li><span class="si">◆</span><span>Nghi lễ buông bỏ và tha thứ thật sự cho những ký ức tổn thương quá khứ</span></li>
+            </ul>
+            <div class="win-box"><strong>Chiến thắng nhanh:</strong> Nhận diện chính xác 01 đến 03 niềm tin lỗi đang giữ tài chính đứng yên và cảm nhận: "Đây không phải lỗi của mình."</div>
+            <div style="margin-top: 14px;">
+              <span style="display:inline-block; background:rgba(200,168,74,.1); border:1px dashed rgba(200,168,74,.3); border-radius:4px; font-size:12px; color:var(--gold); padding:6px 12px; margin-right:6px; margin-top:6px;">🎁 Workbook Bản Đồ Niềm Tin Ngầm Về Tiền</span>
+              <span style="display:inline-block; background:rgba(200,168,74,.1); border:1px dashed rgba(200,168,74,.3); border-radius:4px; font-size:12px; color:var(--gold); padding:6px 12px; margin-top:6px;">🎁 Bộ Câu Hỏi Khai Mở</span>
+            </div>
+          </div>
+          <div class="session-img-col">
+            <div class="si-ph">
+              <div class="ph-icon">📸</div>
+              <div class="ph-label">Ảnh Thảo buổi 1</div>
+              <div class="ph-note">Không gian thiền, chữa lành.<br>Tông xanh sâu, ánh sáng dịu.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUỔI 2 -->
+      <div class="session">
+        <div class="session-head">
+          <div class="sn">Buổi 2 · Kiến Tạo</div>
+          <div>
+            <div class="sh-tag">Thứ 6 · 24/04/2026 · 20h30 đến 22h30 · Online Zoom</div>
+            <div class="sh-title">Định Danh Khao Khát và Vạch Lộ Trình An Thịnh</div>
+          </div>
+        </div>
+        <div class="session-body">
+          <div class="session-content">
+            <ul class="s-items">
+              <li><span class="si">◆</span><span>Viết lại mối quan hệ với tiền và lập trình lại tần số đủ đầy trong 28 ngày</span></li>
+              <li><span class="si">◆</span><span>Khám phá Bản Đồ An Thịnh cá nhân hóa qua Thần Số Học Nhân Quả và Bát Tự Thịnh Vượng</span></li>
+              <li><span class="si">◆</span><span>Gọi tên điều mình thực sự muốn và xác định bước đầu tiên để Tự tin X2 thu nhập trong 90 ngày tới</span></li>
+              <li><span class="si">◆</span><span>Xác định hành động cụ thể để bắt đầu hành trình 21 ngày theo Bản Đồ An Thịnh của riêng bạn</span></li>
+            </ul>
+            <div class="win-box"><strong>Chiến thắng nhanh:</strong> Gọi tên điều mình thực sự muốn và có lộ trình hành động để <strong>Tự tin X2 thu nhập trong 90 ngày tới.</strong></div>
+            <div style="margin-top: 14px;">
+              <span style="display:inline-block; background:rgba(200,168,74,.1); border:1px dashed rgba(200,168,74,.3); border-radius:4px; font-size:12px; color:var(--gold); padding:6px 12px; margin-right:6px; margin-top:6px;">🎁 Bản Đồ An Thịnh Cá Nhân Hóa</span>
+              <span style="display:inline-block; background:rgba(200,168,74,.1); border:1px dashed rgba(200,168,74,.3); border-radius:4px; font-size:12px; color:var(--gold); padding:6px 12px; margin-top:6px;">🎁 Sổ Tay 21 Ngày Tái Lập Tần Số An Thịnh</span>
+            </div>
+          </div>
+          <div class="session-img-col">
+            <div class="si-ph">
+              <div class="ph-icon">📸</div>
+              <div class="ph-label">Ảnh Thảo buổi 2</div>
+              <div class="ph-note">Bình an, tự tin, nhìn về phía trước.<br>Tông vàng ấm, ánh sáng tự nhiên.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 36px;">
+      <a class="cta-main" href="#">Tôi Muốn Trở Về Với Sự An Thịnh</a>
+      <p class="cta-note" style="margin-top: 10px;">Để lại thông tin để giữ chỗ ngay hôm nay</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ TRANSFORMATION ══════════ -->
+<section class="sec alt">
+  <div class="wrap">
+    <span class="sec-label">Kết quả cam kết</span>
+    <h2 class="sec-title">Bạn Sẽ Rời Đi Với Điều Gì Cụ Thể?</h2>
+
+    <table class="transform-table">
+      <thead>
+        <tr>
+          <th>Trước khi tham gia</th>
+          <th>Sau 2 buổi tối cùng Thảo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nỗ lực nhiều nhưng thu nhập đứng yên, mông lung không biết làm gì tiếp theo</td>
+          <td>Nhìn thấy rõ Bản Đồ cuộc đời, gọi tên đúng khao khát và <strong style="color:#a0dfb8;">Tự Tin X2 Thu Nhập</strong></td>
+        </tr>
+        <tr>
+          <td>Tiền đến rồi đi, bất an tài chính mãi không dứt</td>
+          <td>Chấm dứt mãi mãi vòng lặp mất tiền, vận hành tài chính trong sự bình an</td>
+        </tr>
+        <tr>
+          <td>Hôn nhân rạn nứt vì tiền bạc, mâu thuẫn không lời giải</td>
+          <td>Chữa lành tổn thương hôn nhân, biến tài chính thành sợi dây kết nối yêu thương</td>
+        </tr>
+        <tr>
+          <td>Nghi ngờ bản thân, không biết mình muốn gì, sống theo kỳ vọng người khác</td>
+          <td>Chạm lại Người Phụ Nữ An Thịnh — Biết rõ mình là ai và xứng đáng với điều gì</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ PROOF ══════════ -->
+<section class="sec">
+  <div class="wrap">
+    <span class="sec-label">Bằng chứng xã hội</span>
+    <h2 class="sec-title">Những Cuộc Đời Đã Được Tái Lập</h2>
+    <p class="sec-lead" style="font-style: italic; color: var(--txt3);">Mông lung / Tan vỡ → Giải mã Bản Đồ → An Thịnh / X2 Thu Nhập</p>
+
+    <div class="proof-cards">
+
+      <div class="proof-card">
+        <div class="pc-avatar"><div class="av-ph">👤</div></div>
+        <div class="pc-body">
+          <div class="pc-name">Chị Dung · 46 tuổi</div>
+          <div class="pc-role">Giáo viên cấp 1 kiêm huấn luyện viên sức khỏe</div>
+          <p class="pc-text">Chị là người tử tế, luôn cho đi đến kiệt sức. Chị từng rưng rưng nước mắt: "Sao ai cũng cần chị, mà chị chẳng còn lại gì cho chính mình? Chị dành nhiều tình yêu thương cho gia đình nhưng gia đình cũng không ghi nhận chị." Sau khi được Giải Mã Bản Đồ Phước Nghiệp của chính mình và được chữa lành tổn thương trong quá khứ, chị nhận ra mình mang năng lượng người chữa lành nhưng chưa biết cách giữ năng lượng cho mình. Chị bắt đầu đặt ranh giới yêu thương và cho đi có trí tuệ.</p>
+          <p class="pc-result">Chỉ trong 60 ngày: thu nhập tăng, khách hàng tự tìm đến một cách tự nhiên. Đặc biệt, chị đã có giấc ngủ bình an đầu tiên sau nhiều năm tự làm mình tổn thương.</p>
+          <p class="pc-quote">"Hóa ra, khi sống đúng với Bản Đồ Phước Nghiệp của riêng mình, cuộc đời trở nên nhẹ nhàng và an vui đến lạ thường."</p>
+        </div>
+      </div>
+
+      <div class="proof-card">
+        <div class="pc-avatar"><div class="av-ph">👤</div></div>
+        <div class="pc-body">
+          <div class="pc-name">Em Vân · 37 tuổi</div>
+          <div class="pc-role">Tư vấn du học và xuất khẩu lao động</div>
+          <p class="pc-text">Vân từng đạt thu nhập khoảng 100 triệu mỗi tháng. Rồi trong 3 tháng liên tiếp, dù vẫn đăng bài đều, vẫn đi gặp khách, không một ai chốt hợp đồng. Không một dòng tiền vào. Sau 2 tiếng ngồi cùng Thảo, được Giải Mã Bản Đồ Phước Nghiệp và được chữa lành tổn thương trong quá khứ, em đã gỡ bỏ được niềm tin gắn tiền với tội lỗi.</p>
+          <p class="pc-result">Sau 30 ngày: người nợ tiền đã chặn số trong 3 tháng tự nhắn tin xin trả góp. Có 3 khách hàng mới inbox dù chưa chạy quảng cáo lại. Hợp đồng du học thành công đầu tiên trở lại.</p>
+          <p class="pc-quote">"Em thấy kỳ lắm chị ơi. Em chưa làm gì hết mà khách hàng và tiền như cứ tự chạy về phía em."</p>
+        </div>
+      </div>
+
+      <div class="proof-card">
+        <div class="pc-avatar"><div class="av-ph">👤</div></div>
+        <div class="pc-body">
+          <div class="pc-name">Sao Mi · 34 tuổi</div>
+          <div class="pc-role">Dược sĩ tại Bệnh Viện kiêm Coach Thần Số Học</div>
+          <p class="pc-text">Sao Mi có kiến thức về số học, có tâm huyết giúp đỡ con người nhưng vẫn chưa tạo được thu nhập từ nghề Coaching. Sau khi ngồi cùng Thảo, em nhận ra mình đang vô thức định giá bản thân thấp hơn giá trị thật và sợ nhận tiền vì cảm thấy mình chưa xứng đáng. Đó không phải kém năng lực, mà là vết thương về giá trị bản thân chưa được chữa lành trong phần mềm vô thức.</p>
+          <p class="pc-result">Trong 30 ngày: X2 thu nhập, có thêm 15 triệu từ coaching mà không cần học thêm một kỹ năng mới nào cả.</p>
+          <p class="pc-quote">"Em không ngờ thứ đang kéo em lại không phải là thiếu kiến thức. Mà là em chưa cho phép mình nhận đúng giá trị mình xứng đáng được nhận."</p>
+        </div>
+      </div>
+
+    </div>
+    <p class="proof-cta">Nếu họ làm được, <strong>liệu bạn có làm được không?</strong></p>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ PRICING ══════════ -->
+<section class="sec alt">
+  <div class="wrap">
+    <span class="sec-label">Giá trị và cam kết</span>
+    <h2 class="sec-title">Tại Sao Chỉ <span class="hl">98.000đ</span>?</h2>
+
+    <p class="sec-lead">Có lẽ bạn sẽ thắc mắc: một phương pháp giúp tái định vị bản sắc, thu hút thịnh vượng và thay đổi vận mệnh tại sao lại có mức giá như vậy?</p>
+    <p class="sec-lead"><strong>Sự thật là:</strong> 98K không phải là giá trị của kiến thức mình trao đi. Nếu định giá đúng theo giá trị chuyển hoá, con số này sẽ là vài triệu, thậm chí vài chục triệu đồng.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-num">01</div>
+        <div class="why-title">Xoá Bỏ Mọi Rào Cản</div>
+        <div class="why-desc">Mình muốn bất kỳ ai đang bị kẹt trong vòng lặp mất phương hướng, bất kỳ ai đang loay hoay tìm đường thoát cho cuộc đời mình đều có cơ hội tiếp cận phương pháp này mà không phải lo lắng về tài chính.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-num">02</div>
+        <div class="why-title">Phí Cam Kết</div>
+        <div class="why-desc">Trong tâm linh và năng lượng, sự miễn phí thường đi kèm với sự hời hợt. 98K là một Phí Cam Kết. Khi bạn chi trả, dù là một số tiền nhỏ, đó là lúc bạn phát ra tín hiệu với vũ trụ rằng: "Tôi nghiêm túc với sự chuyển hoá của chính mình."</div>
+      </div>
+    </div>
+
+    <div class="price-banner">
+      <p class="price-orig">Tổng giá trị nhận được: 1.490.000đ</p>
+      <div class="price-main">98.000<span>đ</span></div>
+      <ul class="value-list">
+        <li><span class="vl-icon">◆</span><span>2 buổi Live trực tiếp chuyển hoá cùng Thảo · 120 phút mỗi buổi</span></li>
+        <li><span class="vl-icon">◆</span><span>Workbook Bản Đồ Niềm Tin Ngầm và Bộ Câu Hỏi Khai Mở</span></li>
+        <li><span class="vl-icon">◆</span><span>File PDF Bản Đồ An Thịnh Cá Nhân Hóa</span></li>
+        <li><span class="vl-icon">◆</span><span>Sổ Tay 21 Ngày Tái Lập Tần Số An Thịnh</span></li>
+        <li><span class="vl-icon">◆</span><span>Audio Chữa Lành Nội Tâm và Mối Quan Hệ Với Tiền · 18 phút</span></li>
+      </ul>
+      <div style="margin-top: 24px;">
+        <a class="cta-main" href="#">Tôi Sẵn Sàng Tháo Gỡ Phần Mềm Lỗi &amp; Chạm An Thịnh</a>
+      </div>
+      <p class="cta-note" style="margin-top: 12px;">98.000đ · Online Zoom · 23 và 24/04/2026</p>
+    </div>
+
+    <div class="guarantee">
+      <div class="gicon">🛡</div>
+      <div class="gtext">
+        <strong>Đảm Bảo Hoàn Tiền Toàn Phần:</strong> Nếu sau Buổi 1 bạn chưa tự chẩn đoán được điểm kẹt Phần Mềm An Thịnh của mình, hoặc đơn giản là cảm thấy đây không phải thứ mình cần, nhắn tin cho mình. Mình hoàn lại 100% chi phí. Không hỏi thêm gì. Bạn giữ lại toàn bộ workbook và tài liệu.<br><br>
+        Liên hệ: <a href="mailto:hello@phunuanthinh.com">hello@phunuanthinh.com</a> · Mình dám đưa ra cam kết này vì qua hơn 3 năm và hàng ngàn buổi khai vấn, chưa có ai tham gia Buổi 1 mà không tìm ra ít nhất một insight thay đổi cách họ nhìn về tài chính và hạnh phúc của mình.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="dline"></div><div class="dicon">◆</div><div class="dline"></div></div>
+
+<!-- ══════════ CLOSE + FAQ ══════════ -->
+<section class="sec">
+  <div class="wrap">
+    <span class="sec-label">Quyết định của bạn hôm nay</span>
+    <h2 class="sec-title">Bạn Đang Đứng Trước Một Ngã Rẽ</h2>
+
+    <div class="choice-grid">
+      <div class="cc">
+        <div class="cc-tag">Lựa chọn 1</div>
+        <ul class="cc-items">
+          <li>Tiếp tục nỗ lực trong mệt mỏi và mông lung</li>
+          <li>Vòng lặp tổn thương vẫn lặp lại</li>
+          <li>Vẫn không biết mình thực sự muốn gì</li>
+          <li>Vẫn định giá bản thân thấp hơn giá trị thật</li>
+          <li>3 tháng nữa vẫn đứng ở chỗ cũ và tự hỏi tại sao</li>
+        </ul>
+      </div>
+      <div class="cc good">
+        <div class="cc-tag">Lựa chọn 2</div>
+        <ul class="cc-items">
+          <li>Dành 2 buổi tối cùng Thảo</li>
+          <li>Nhìn vào Bản Đồ Phước Báu &amp; Nghiệp Quả của mình</li>
+          <li>Gọi tên điều mình thực sự muốn</li>
+          <li>Bắt đầu hành trình An Thịnh thật sự</li>
+          <li>Năm sau nhìn lại và biết điểm thay đổi là ở đây</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: clamp(22px, 3vw, 32px); color: var(--cream); margin: 48px 0 6px; font-weight: 700;">Câu Hỏi Hay Gặp</h3>
+
+    <div class="faq">
+      <div class="faq-item">
+        <p class="faq-q">Workshop này có phải là khóa học đầu tư hay làm giàu không?</p>
+        <p class="faq-a">Không. Đây không phải là nơi dạy bạn chiến lược đầu tư hay cách kiếm tiền nhanh. Workshop này đi vào gốc rễ của những vết thương đang ngăn tiền đến với bạn. Khi gốc rễ được chữa lành, chiến lược nào bạn áp dụng cũng sẽ có kết quả tốt hơn.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Tôi đã thử nhiều lớp học chữa lành về tiền, về hôn nhân rồi mà không thay đổi được, tại sao lần này lại khác?</p>
+        <p class="faq-a">Hầu hết những gì bạn thử trước đây đều cố thay đổi hành vi bên ngoài. Workshop này không dạy thêm gì, nó giúp bạn nhìn thấy thứ đang ngăn bạn thay đổi từ bên trong. Đó là hai việc hoàn toàn khác nhau. Và người dẫn bạn không phải chuyên gia lý thuyết mà là người đã từng đứng đúng chỗ bạn đang đứng và x10 thu nhập từ đó.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Tôi đã từng mất tiền lớn, tôi có phù hợp không?</p>
+        <p class="faq-a">Workshop này được tạo ra chính xác cho người đó. Thảo cũng đã mất hơn 2 tỷ trước khi tìm ra con đường này. Trải nghiệm mất mát của bạn không phải là vật cản mà là nền tảng để bạn hiểu sâu hơn bất kỳ ai.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Tôi không có thời gian, mỗi ngày đã kiệt sức rồi.</p>
+        <p class="faq-a">2 tiếng mỗi tối khi con đã ngủ. Ngồi ở nhà, tai nghe, cốc trà. Không cần đến đâu. Và "không có thời gian cho bản thân" chính là một trong những thứ mà 2 buổi tối này sẽ giúp bạn nhìn rõ hơn.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Chồng hay gia đình tôi không ủng hộ tôi học thêm nữa.</p>
+        <p class="faq-a">Đây là Zoom bạn vào một mình, tai nghe, không ai biết nếu bạn không muốn nói. Và đây là lần đầu tiên bạn cho phép bản thân tự quyết định một điều gì đó cho chính mình mà không cần xin phép.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Tôi có cần biết gì về Thần số học và Bát Tự trước không?</p>
+        <p class="faq-a">Không cần biết gì cả. Thảo sẽ hướng dẫn từng bước ngay trong workshop. Và Thần số học, Bát Tự ở đây được dùng như công cụ tự nhận thức, không phải bói toán hay dự đoán tương lai.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Workshop phù hợp với những ai?</p>
+        <p class="faq-a">Phụ nữ từ 28 đến 55 tuổi đang cảm thấy tài chính của mình không phản ánh đúng nỗ lực và năng lực thật sự, chưa được sống là chính mình. Đặc biệt phù hợp nếu bạn đã từng thử kinh doanh nhiều thứ mà vẫn chưa thấy sự thay đổi bền vững về dòng tiền và hòa hợp hôn nhân.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Tôi đang ở trạng thái rất tệ, liệu có phù hợp không?</p>
+        <p class="faq-a">Workshop này được tạo ra chính xác cho người đang ở trạng thái đó. Không phải khi mọi thứ ổn rồi mới bắt đầu. Chính những lúc tối nhất, bước đầu tiên lại quan trọng nhất. Và bước đầu tiên không cần là bước lớn.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Sau workshop tôi sẽ làm gì tiếp theo?</p>
+        <p class="faq-a">Bạn sẽ có Bản Đồ An Thịnh Cá Nhân Hóa giúp xác định đúng kho báu bên trong để gia tăng dòng tiền ngay từ workshop. Nếu muốn đi sâu hơn, phần VIP có buổi đọc riêng Bản Đồ Thần Số Học Nhân Duyên Quả cùng Thảo để cá nhân hóa lộ trình tiếp theo. Và cộng đồng sau workshop là nơi bạn tiếp tục được hỗ trợ.</p>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding: 52px 0 32px;">
+      <p class="close-q">
+        "Khi Bạn Ngừng Tự Phá Hoại Mình,<br>
+        Vòng Lặp Mất Tiền Và Tổn Thương Hôn Nhân Sẽ Chấm Dứt Mãi Mãi,<br>
+        Và Hành Trình Trở Thành <em>Người Phụ Nữ An Thịnh Thật Sự</em> Bắt Đầu."
+      </p>
+      <p class="close-note">Không ai nói với bạn rằng bạn được phép dừng lại. Được phép không hiểu. Được phép cần người dẫn đường. Thảo đang nói điều đó với bạn hôm nay.</p>
+      <a class="cta-main" href="#">Tôi Sẵn Sàng Tháo Gỡ Phần Mềm Lỗi &amp; Chạm An Thịnh</a>
+      <p class="cta-note" style="margin-top: 12px;">98.000đ · Hoàn tiền 100% nếu không thấy giá trị sau Buổi 1</p>
+    </div>
+
+    <div class="sig">
+      <div class="sig-ph">📸</div>
+      <div class="sig-name">Thảo Thân Thương</div>
+      <div class="sig-role">Người đồng hành cùng bạn chinh phục cuộc sống An Thịnh Thật Sự từ gốc rễ</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 Thảo Thân Thương · phunuanthinh.com · hello@phunuanthinh.com
+</div>
+
+</body>
+</html>
